@@ -25,13 +25,6 @@ Actualmente sigo el [Data Engineering Zoomcamp](https://github.com/DataTalksClub
 
 ### [bici-clima](https://github.com/Cotrine/bici-clima): ¿el clima cambia cómo se usan las bicis en Nueva York?
 
-<a href="https://github.com/Cotrine/bici-clima">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/resultado_clima_dark.svg">
-    <img alt="Con lluvia o nieve, los viajes por hora caen entre 62% y 67% en Nueva York y Jersey City" src="img/resultado_clima_light.svg" width="100%">
-  </picture>
-</a>
-
 Cruza 1.2 millones de viajes de Citi Bike con el clima de cada hora. El hallazgo se repite en dos ciudades (Nueva York y Jersey City) y en dos motores (PostgreSQL y BigQuery).
 
 | Etapa | Qué hice |
