@@ -43,6 +43,20 @@ Cruza 1.2 millones de viajes de Citi Bike con el clima de cada hora. El hallazgo
 | Transformación | modelos en dbt, de datos crudos a una tabla final por hora |
 | Machine Learning | regresión en BigQuery ML, servida como API REST con TensorFlow Serving |
 
+## Formación
+
+**Oracle Next Education (ONE), G9: Data Science**, Oracle y Alura Latam · julio 2025 a abril 2026 · más de 390 horas · [ver certificado](https://cursos.alura.com.br/user/2022204050/fullCertificate/9abeb75d6616bd00c890a6a4c39af79b)
+
+| Ruta | Horas | Contenido |
+|---|---:|---|
+| Aprendiendo a hacer ETL | 71 | NumPy, pandas (lectura de formatos, transformación y agrupación), visualización de datos |
+| Estadística y Machine Learning | 65 | estadística con Python, regresión lineal, clasificación, validación de modelos |
+| Fundamentos de Python y Datos | 49 | Python para datos, pandas, modelado de bases de datos |
+| Principiante en Programación | 78 | lógica de programación, Git y GitHub, HTML y CSS |
+| Cursos complementarios | 42 | SQL con MySQL, terminal, redes y protocolos |
+
+**Data Engineering Zoomcamp**, DataTalksClub · en curso · Docker, Terraform, Kestra, BigQuery, dbt
+
 ## Próximos pasos
 
 - dbt: tests de calidad de datos y documentación
