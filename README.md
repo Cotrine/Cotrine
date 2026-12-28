@@ -35,6 +35,7 @@ Cruza 1.2 millones de viajes de Citi Bike con el clima de cada hora. El hallazgo
 | Optimización | tablas particionadas en BigQuery: una consulta por fecha lee 96% menos datos |
 | Transformación | modelos en dbt, de datos crudos a una tabla final por hora |
 | Machine Learning | regresión en BigQuery ML, servida como API REST con TensorFlow Serving |
+| Visualización | [dashboard interactivo en Looker Studio](https://datastudio.google.com/reporting/7c4d1a8d-bd62-4a92-bdeb-e491ce67a265) con KPIs y filtros por fecha y clima |
 
 ## Formación
 
@@ -53,6 +54,5 @@ Cruza 1.2 millones de viajes de Citi Bike con el clima de cada hora. El hallazgo
 ## Próximos pasos
 
 - dbt: tests de calidad de datos y documentación
-- Dashboard en Looker Studio sobre el proyecto bici-clima
 - AWS: llevar una parte del pipeline a S3 y Athena
 - Procesamiento por lotes con Spark y streaming con Kafka
